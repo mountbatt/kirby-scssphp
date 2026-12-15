@@ -47,3 +47,7 @@ sftp-config.json
 .sass-cache
 .scss-cache
 *.css.map
+
+/vendor/
+/kirby/
+/dist/
