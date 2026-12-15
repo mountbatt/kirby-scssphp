@@ -86,7 +86,7 @@ Do not upload cached build state from another environment. You can exclude gener
 
 ## Updating from the old plugin
 
-Version 2 is a new major release for **Kirby 6 and PHP 8.3+**. Use the previous repository revision for Kirby 3/4 projects.
+Version 2 is a new major release for **Kirby 6 and PHP 8.3+**. Kirby 5 and older projects should stay on the previous 1.x code until they have been upgraded.
 
 1. Replace the old `site/plugins/scssphp` directory with the new complete plugin.
 2. **Remove `site/snippets/scss.php`.** A site snippet overrides a plugin snippet, so leaving the old file in place would continue using the old implementation.
